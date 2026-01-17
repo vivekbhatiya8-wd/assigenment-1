@@ -1,0 +1,10 @@
+2) following basic structure
+
+* <!DOCTYPE html> declaration.
+ ans :  <!DOCTYPE html>
+
+* <head>,<body>,<html>
+ ans : The <head> tag contains meta-information about the page. This is stuff the browser needs to know, but it isn't displayed directly. It includes the page title you see in the browser tab, links to CSS stylesheets, and other data for search engines.
+       The <body> tag contains all the visible content of the webpage—everything the user actually sees, like headings, paragraphs, images, and links.
+       In an <HTML> document, the <head> and <body> tags separate two very different kinds of information.
+

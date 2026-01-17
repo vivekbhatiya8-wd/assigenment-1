@@ -1,0 +1,11 @@
+1) explain the structure of html document and the purpose of DOCTYPE.
+
+ans:
+
+
+1 <html>: This is the root element that wraps all the content on the page.
+2 <head>: This section contains meta-information about the page that isn't displayed directly. This includes the page title, links to CSS stylesheets, and other metadata.
+3 <body>: This contains all the visible content of the webpage, like headings, paragraphs, images, and links. 
+
+
+The purpose of the <!DOCTYPE> declaration is to tell the wenb browser that the document is a modern HTML5 page.

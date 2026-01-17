@@ -1,0 +1,10 @@
+3) inside the head section, add title for your web page
+ans:
+
+<html>
+<head>
+	<title>this is title</title>
+</head>
+<body>
+</body>
+</html>

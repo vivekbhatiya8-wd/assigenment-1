@@ -1,0 +1,5 @@
+4) inside the body section
+ans:
+  <body>
+	1.<h1></h1 >to <h6></h6>
+	2.<p></p>

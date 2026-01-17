@@ -1,0 +1,9 @@
+2) list and explain at least five common html tag used in web designing.
+
+ans: 
+
+1 <h1> to <h6>: Heading tags, used to define the structure and hierarchy of text.
+2 <p>: The paragraph tag, for blocks of text.
+3 <a>: The anchor tag, used to create hyperlinks.
+4 <img>: The image tag, for embedding images.
+5 <div>: A generic container used to group other elements for layout and styling.

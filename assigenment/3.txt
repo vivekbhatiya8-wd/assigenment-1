@@ -1,0 +1,7 @@
+3)describe the differnce between block level and inline eliments in html.
+
+ans :
+
+ --Block-level elements always start on a new line and, by default, take up the full width available to them. Think of them as building blocks that stack on top of each other. Common examples are <div>, <p>, and heading tags like <h1>.
+
+ --Inline elements, on the other hand, do not start on a new line and only take up as much width as their content needs. They flow along with the text, like a bolded word inside a sentence. Common examples are <a> (links), <span>, and <strong>.

@@ -1,0 +1,11 @@
+                                          assigement-1
+
+1) craete a new html file.
+
+<!DOCTYPE html>
+<head>
+	<title></title>
+</head>
+<body>
+</body>
+</html>
